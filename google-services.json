@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "779389425539",
+    "project_id": "madhusiri-ba31f",
+    "storage_bucket": "madhusiri-ba31f.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:779389425539:android:4df2b842973684538288b6",
+        "android_client_info": {
+          "package_name": "com.example.madhusiri"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyD7-84srF6ki5dqZgBwF42S-1_ir0Yq6k4"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
